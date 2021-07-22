@@ -13,8 +13,8 @@ To assess the accuracy, we
 
 ## Completed samples
 
-1. First sample, accuracy 87%
-2. Second sample, accuracy 92%
+1. [First sample](https://github.com/welfare-state-analytics/riksdagen-corpus/blob/mp/input/curation/intros.md), accuracy 88.4%
+2. Second sample, accuracy 91.1%
 
 # #2 MP detection in introduction
 
@@ -39,9 +39,9 @@ After detecting introductions, the rest of the plaintext will be categorized int
 To assess the accuracy, we
 
 1. Sampled 25 pages per decade at uniform probability
-2. For each paragraph classified as a ```<note>```
+2. For each paragraph classified as a ```<note>``` in the sample
    * If it is not a transcription of a person speaking, it is deemed correct, otherwise incorrect.
-2. For each paragraph inside a ```<u>``` tag
+2. For each paragraph inside a ```<u>``` tag in the sample
    * If it is a person speaking, it is deemed correct, otherwise incorrect.
 
 ## Completed samples
