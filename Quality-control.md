@@ -40,6 +40,9 @@ To assess the accuracy, we
 
 1. Sampled 25 pages per decade at uniform probability
 2. For each paragraph classified as a ```<note>```
+   * If it is not a transcription of a person speaking, it is deemed correct, otherwise incorrect.
+2. For each paragraph inside a ```<u>``` tag
+   * If it is a person speaking, it is deemed correct, otherwise incorrect.
 
 ## Completed samples
 
