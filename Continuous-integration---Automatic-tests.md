@@ -35,6 +35,7 @@ The .yml files can be found under ```.github/workflows/```
 On updates to pull requests
 - check_manual.yml (doesn't exist yet)
   - Checks that manual changes have not been overridden in Parla-Clarin files
+  - scripts/update_hashes.py
 
 General
 - Refactor paragraph hashes so that manual changes are also saved to an external file. Otherwise we cannot keep observe deletions of manually edited paragraphs. 
