@@ -97,3 +97,5 @@ Date in the YYYY-MM-DD format. Text content includes the original text.
 ```
 
 Page beginnings do not have textual content. They have two attributes: n which refers to the page number, and facs which links to the scanned image of the page.
+
+In our case, the links will point to Betalab (eg. https://betalab.kb.se/prot-1949--ak--12/prot_1949__ak__12-002.jp2/_view). The files are non-copyrighted, but you need credentials to access them.
