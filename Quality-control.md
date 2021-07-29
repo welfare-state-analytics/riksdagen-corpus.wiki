@@ -31,7 +31,7 @@ To assess the accuracy, we
 ## Completed samples
 
 0. Automatic check which only counted "unknowns", accuracy upper bound 68.7%
-1. Test sample with 5 per decade, accuracy ???
+1. Test sample with 5 per decade, accuracy 76.6%
 
 # #3 Paragraph classification
 
