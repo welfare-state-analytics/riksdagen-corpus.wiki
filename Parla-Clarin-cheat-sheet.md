@@ -68,7 +68,7 @@ in addition to ```<seg>``` tags, ```<u>``` tags have attributes
 <u who="talmannen_u42fd2">
 ```
 
-who attribute drenotes the speaker.
+the _who_ attribute refers to the speaker.
 
 ```xml
 <u xml:id="speech1" cont="speech2" who="talmannen_u42fd2">Hej!</u>
